@@ -1,0 +1,10 @@
+{
+  "name": "websockets-chat-with-socketio",
+  "version": "1.0.0",
+  "description": "Socket.io app",
+  "main": "index.js",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
